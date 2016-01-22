@@ -56,7 +56,7 @@ Lessons
 
 # Server
 
-Mongoose Schemas ()
+[Mongoose Schemas](https://github.com/CodeNetMe/Application/wiki/Hackathon-App-Design#schemas) store as .js files and registered.
 
 
 # Client

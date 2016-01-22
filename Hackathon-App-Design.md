@@ -56,9 +56,11 @@ Lessons
 
 # Server
 
-[Mongoose Schemas](https://github.com/CodeNetMe/Application/wiki/Hackathon-App-Design#schemas) store as .js files and registered.
+index.js responsible for starting the server
 
-[create an anchor](#Schemas)
+api.js handles server routing and http requests.
+
+Mongoose Schemas stored as .js files and registered.
 
 
 # Client

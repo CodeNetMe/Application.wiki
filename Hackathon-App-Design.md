@@ -58,7 +58,7 @@ Lessons
 
 [Mongoose Schemas](https://github.com/CodeNetMe/Application/wiki/Hackathon-App-Design#schemas) store as .js files and registered.
 
-[create an anchor](#anchors-in-markdown)
+[create an anchor](#Schemas)
 
 
 # Client
